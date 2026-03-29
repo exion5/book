@@ -1,0 +1,294 @@
+/* Library-specific styles */
+.books-list {
+  padding: 0 20px;
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 20px;
+}
+
+.book-card {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 0.5px solid var(--color-border-tertiary);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.book-card:hover {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.book-card:last-child {
+  border-bottom: none;
+}
+
+.book-cover {
+  width: 52px;
+  height: 78px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.book-cover-sm {
+  width: 44px;
+  height: 66px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 3px;
+  position: relative;
+  overflow: hidden;
+}
+
+.book-cover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.book-cover-img.loaded {
+  opacity: 1;
+}
+
+.cover-a {
+  background: #3c3489;
+}
+.cover-b {
+  background: #085041;
+}
+.cover-c {
+  background: #993c1d;
+}
+.cover-d {
+  background: #0c447c;
+}
+.cover-e {
+  background: #3b6d11;
+}
+
+.cover-spine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 3px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.cover-title {
+  font-size: 9px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.2;
+  text-align: right;
+  z-index: 1;
+}
+
+.book-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+}
+
+.book-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.book-author {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.progress-wrap {
+  margin-top: 6px;
+}
+
+.progress-bar {
+  height: 3px;
+  background: var(--color-border-tertiary);
+  border-radius: 2px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--color-accent);
+  border-radius: 2px;
+}
+
+.progress-text {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  margin-top: 3px;
+}
+
+.status-badge {
+  font-size: 10px;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: 8px;
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.badge-reading {
+  background: var(--color-reading-bg);
+  color: var(--color-reading);
+}
+
+.badge-want {
+  background: var(--color-want-bg);
+  color: var(--color-want);
+}
+
+.badge-done {
+  background: var(--color-finished-bg);
+  color: var(--color-finished);
+}
+
+.book-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.pages {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
+
+.more-btn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Currently Reading Card */
+.currently-strip {
+  padding: 0 20px;
+  margin-bottom: 16px;
+}
+
+.currently-card {
+  background: var(--color-background-secondary);
+  border-radius: var(--border-radius-lg);
+  padding: 14px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.currently-card:hover {
+  background: #ebebf0;
+}
+
+.currently-cover {
+  width: 44px;
+  height: 66px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 3px;
+  position: relative;
+  overflow: hidden;
+}
+
+.currently-cover .book-cover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.currently-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.currently-eyebrow {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-reading);
+  margin-bottom: 4px;
+}
+
+.currently-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.currently-author {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.currently-progress-bar {
+  height: 4px;
+  background: var(--color-border-tertiary);
+  border-radius: 2px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.currently-progress-fill {
+  height: 100%;
+  background: var(--color-accent);
+  border-radius: 2px;
+}
+
+.currently-progress-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.currently-progress-text {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
